@@ -1,0 +1,13 @@
+{
+  "name": "pinball-puzzle",
+  "version": "1.0.0",
+  "description": "Pinball Puzzle Game",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
